@@ -5,7 +5,7 @@ DSA lab project:-
 A console-based C++ project that manages hospital beds. It admits patients, gives them free beds, puts them in a waiting queue when the ward is full, and lets you search for patients.
 
 **Student:** Himanshu Kumar
-**Project ID:** 25EACCS129
+**Roll No:** 25EACCS129
 **Subject:** Data Structures and Algorithms (DSA) lab project
 
 ## Data structures and concepts used
